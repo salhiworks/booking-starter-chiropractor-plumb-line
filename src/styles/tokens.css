@@ -1,0 +1,81 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* The line. Everything on the page hangs from here: 38% of the width, or close to the left edge on phones. */
+  --x: 8.2%;
+  --xw: 8.2vw; /* the same place, for sizes that cannot use a percentage */
+  --hang: 1.125rem; /* the air between the line and whatever hangs from it */
+
+  /* Page */
+  --stone: #d8d7d2;
+  --chalk: #f3f2ef;
+  --paper: var(--stone);
+  --raised: #ffffff;
+  --ink: #111111;
+  --soft: #2b2b29; /* reading text */
+  --muted: #53524d; /* small text: 5:1 or more on stone */
+  --faint: #72716b; /* only for words of 24 px and up: 3:1 or more on stone */
+  --line: #b4b3ad;
+  --dark: #111111;
+  --on-dark: #f3f2ef;
+  --on-dark-muted: #b5b4ae;
+  --danger: #a4161a;
+
+  --accent: #2340ff;
+  --on-accent: #ffffff;
+  --accent-ink: #2340ff;
+  --accent-light: #9aa8ff;
+
+  /* Type: one family. Huge and tight at 600, small and plain at 400. */
+  --font-display: 'Epilogue Variable', 'Epilogue', 'Helvetica Neue', Arial, sans-serif;
+  --font-text: var(--font-display);
+  --font-label: var(--font-display);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: 1.125rem;
+  --head: 3.75rem; /* the header's height */
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--chalk);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: #5a5953;
+  --bk-line: #cfcec8;
+  --bk-line-strong: #76756f; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 9%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--stone);
+  --bk-head-ink: var(--ink);
+  --bk-head-line: var(--ink);
+  --bk-summary-bg: var(--stone);
+  --bk-summary-ink: var(--ink);
+  --bk-summary-muted: var(--muted);
+  --bk-summary-line: var(--line);
+  --bk-veil: rgb(17 17 17 / 0.62);
+  --bk-radius: 0px;
+  --bk-radius-lg: 0px;
+  --bk-day-radius: 0px;
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 600;
+  --bk-title-tracking: -0.035em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 500;
+  --bk-label-size: 0.8125rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+@media (min-width: 700px) {
+  :root { --x: 38%; --xw: 38vw; --hang: clamp(1.25rem, 1.6vw, 1.75rem); --gutter: clamp(1.75rem, 2.8vw, 3.5rem); --head: 4.75rem; }
+}
+/* The first screen. In the Live Demo a small floating bar needs the last strip of it. */
+:root { --screen: 100svh; }
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }

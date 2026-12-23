@@ -1,0 +1,13 @@
+{
+  "photos": [
+    {"name": "bob", "master": "bob-cut", "ratio": "812:2667", "width": 720, "widths": [200, 400, 720], "alpha": true, "quality": 62},
+    {"name": "back", "master": "back", "ratio": "4:5", "width": 1792, "widths": [480, 800, 1200, 1792], "quality": 52},
+    {"name": "figure", "master": "figure-cut", "ratio": "814:2649", "width": 814, "widths": [280, 540, 814], "alpha": true, "quality": 58},
+    {"name": "hands", "master": "hands", "ratio": "4:5", "width": 1500, "widths": [480, 800, 1200, 1500], "quality": 50},
+    {"name": "vertebra", "master": "vertebra-cut", "ratio": "1997:1950", "width": 1500, "widths": [640, 1100, 1500], "alpha": true, "quality": 48},
+    {"name": "table", "master": "table-wide", "ratio": "2160:1520", "width": 2160, "widths": [900, 1440, 2160], "quality": 54},
+    {"name": "table-tall", "master": "table-tall", "ratio": "1060:1520", "width": 1060, "widths": [480, 780, 1060], "quality": 54},
+    {"name": "shoes", "master": "shoes-cut", "ratio": "1105:2479", "width": 960, "widths": [420, 700, 960], "alpha": true, "pad": 0, "quality": 50},
+    {"name": "door", "master": "door-edge", "ratio": "1936:1360", "width": 1600, "widths": [640, 1100, 1600], "quality": 48}
+  ]
+}
