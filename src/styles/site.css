@@ -418,3 +418,19 @@ dt { text-wrap: balance; }
 .sheet .pick { padding-block: 1.1rem 0.95rem; }
 .sheet .pick__name { font-size: 1.375rem; line-height: 1.1; }
 .sheet .button { padding-top: 0.9rem; }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 699.98px) {
+  .bar {
+    height: auto;
+    min-height: var(--head);
+  }
+
+  .bar__name {
+    flex-shrink: 1000;
+    min-width: min-content;
+    margin-block: 0.375rem;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
